@@ -1,4 +1,4 @@
-# Skyvius:Drone Tespiti, Takibi ve Yaklaşma Süresi Kestirimi
+# Skyvius: Drone Tespiti, Takibi ve Yaklaşma Süresi Kestirimi
 
 T3 Gemstone O1 üzerinde, USB kameradan alınan görüntüde drone'ları C7x hızlandırıcısında gerçek zamanlı tespit eden, izleri takip eden ve her iz için kutu boyutunun değişiminden yaklaşma süresini (TTC) kestiren, tamamen çevrimdışı çalışan bir uygulama.
 
@@ -176,8 +176,10 @@ Claude ve Claude Code (Anthropic): hata ayıklama, TIDL derleme sorunlarının �
 
 ## Takım ve lisans
 
-- **Takım:** SKYVİUS
-- **Üyeler:** Azra Aygün,Tuğba Gül, Muhammet Taha Ayyıldız, Enes Durudeniz, Enes Haksever
+- **Takım:** skyvius
+- **Takım Kaptanı:** Azraaygun
+- **Üyeler:** Azraaygun, EnesHaksever, tuugbagul, Enesdrdnz, mtayyildiz14
+- **Danışman:** Yok
 - **Lisans:** Bu repodaki çalışmalar referans repodaki lisans koşullarına tabidir; [LICENSE](LICENSE) dosyasına bakın.
 - **Üçüncü taraf model, veri seti ve kütüphaneler:**
   - Ultralytics YOLOv8 (başlangıç ağırlıkları ve eğitim kodu): AGPL-3.0, https://github.com/ultralytics/ultralytics
