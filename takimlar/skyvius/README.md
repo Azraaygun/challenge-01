@@ -97,7 +97,7 @@ sudo python3 olcum/calistir.py --takim skyvius
     - DFL katmanları (Reshape/Transpose/Softmax) genel katman olarak derlendiğinde tensör şekline göre takılma ve çökme görüldü; meta-mimari tip 8 bu işi TIDL'in kendi YOLOv8 bloğunda yapar.
     - Bu blok kutu girişinde DFL'li 64 kanal (4 kenar × 16) bekler: DFL'siz (reg_max=1) model derlenir ama kutular yanlış çıkar. Bu yüzden DFL'li yapı korunmuş, model DFL'den hemen önce kesilmiştir.
     - 5×5 MaxPool katmanları eşdeğer iki ardışık 3×3 MaxPool'a bölünmüştür.
-- **Hazır model kullanıldıysa:** Hazır bir drone modeli kullanılmadı. Model, kendi drone veri setimizle (Seraphim alt kümesi), Ultralytics YOLOv8n'in COCO ön-eğitimli başlangıç ağırlıklarından ince ayarla eğitildi (AGPL-3.0).
+- **Hazır model kullanıldıysa:** Hazır bir drone modeli kullanılmadı. Model, açık bir drone veri setiyle (Seraphim alt kümesi), Ultralytics YOLOv8n'in COCO ön-eğitimli başlangıç ağırlıklarından ince ayarla eğitildi (AGPL-3.0).
 
 **Model seçimi: TI YOLOX-nano-lite'a göre kazanç.** İlk aday, takım arkadaşlarımızın TI edgeai-modelmaker ile eğittiği YOLOX-nano-lite modeliydi (`drone_v2`, 271/271 düğüm C7x'te). İki model aynı kartta, aynı ilk test setinde (100 görüntü, C7x, eşik 0,30) ve aynı bilinen cevaplı yaklaşma videosunda karşılaştırıldı:
 
