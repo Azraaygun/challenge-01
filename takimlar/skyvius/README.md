@@ -176,10 +176,8 @@ Claude ve Claude Code (Anthropic): kart kurulumu ve hata ayıklama, TIDL derleme
 
 ## Takım ve lisans
 
-- **Takım:** skyvius
-- **Takım Kaptanı:** Azraaygun
-- **Üyeler:** Azraaygun, EnesHaksever, tuugbagul, [DOLDURULACAK: diğer iki üyenin GitHub kullanıcı adları]
-- **Danışman:** Yok
+- **Takım:** SKYVİUS
+- **Üyeler:** Azra Aygün,Tuğba Gül, Muhammet Taha Ayyıldız, Enes Durudeniz, Enes Haksever
 - **Lisans:** Bu repodaki çalışmalar referans repodaki lisans koşullarına tabidir; [LICENSE](LICENSE) dosyasına bakın.
 - **Üçüncü taraf model, veri seti ve kütüphaneler:**
   - Ultralytics YOLOv8 (başlangıç ağırlıkları ve eğitim kodu): AGPL-3.0, https://github.com/ultralytics/ultralytics
