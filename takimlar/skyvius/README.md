@@ -172,7 +172,7 @@ Proje bu yarışma için geliştirilmiştir. Takip ve yaklaşma katmanının ilk
 
 ## Kullanılan yapay zekâ araçları
 
-Claude ve Claude Code (Anthropic): kart kurulumu ve hata ayıklama, TIDL derleme sorunlarının çözümü, eğitim ve derleme betikleri, HDMI çıkışı, takip ve yaklaşma kodu, kalibrasyonla açısal boyut, değerlendirme betiği, ölçüm düzenekleri, tarayıcı yayını, belgeler ve grafikler için kullanıldı.
+Claude ve Claude Code (Anthropic): hata ayıklama, TIDL derleme sorunlarının çözümü, eğitim ve derleme betikleri,belgeler ve grafikler için kullanıldı.
 
 ## Takım ve lisans
 
