@@ -1,4 +1,4 @@
-# Skyvius: Uçta Drone Tespiti, Takibi ve Yaklaşma Süresi Kestirimi
+# Skyvius:Drone Tespiti, Takibi ve Yaklaşma Süresi Kestirimi
 
 T3 Gemstone O1 üzerinde, USB kameradan alınan görüntüde drone'ları C7x hızlandırıcısında gerçek zamanlı tespit eden, izleri takip eden ve her iz için kutu boyutunun değişiminden yaklaşma süresini (TTC) kestiren, tamamen çevrimdışı çalışan bir uygulama.
 
