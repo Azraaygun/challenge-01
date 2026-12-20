@@ -186,3 +186,4 @@ Claude ve Claude Code (Anthropic): hata ayıklama, TIDL derleme sorunlarının �
   - TI TIDL çalışma zamanı ve onnxruntime-tidl 1.15: TI, `t3-gem-o1-edgeai` paketiyle gelir
   - ONNX Runtime: MIT; OpenCV: Apache 2.0; NumPy: BSD-3-Clause; PyYAML: MIT; ONNX: Apache 2.0
   - Eğitim ve test veri seti: [Seraphim Drone Detection Dataset](https://huggingface.co/datasets/lgrzybowski/seraphim-drone-detection-dataset), Łukasz Grzybowski (Seraphim Defence Systems), 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Veri setinin bir alt kümesi kullanılmıştır.
+- **T3 Gemstone topluluk forumu:** [tugbagul](https://community.t3gemstone.org/u/tugbagul/summary), [azra_aygun](https://community.t3gemstone.org/u/azra_aygun/activity), [enes_durudeniz](https://community.t3gemstone.org/u/enes_durudeniz/), [enes_haksever](https://community.t3gemstone.org/u/enes_haksever), [mtayyildiz](https://community.t3gemstone.org/u/mtayyildiz)
