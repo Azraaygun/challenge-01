@@ -235,14 +235,3 @@ ROS 2 / ArduPilot DDS üzerinden IMU eklemek değerlendirildi; eklenmedi:
 - Hızın sınırı kamera okuması; hızlandırıcının ancak üçte biri kullanılıyor.
 - Gerçek drone ile uçuş testi henüz yapılmadı: canlı kamerada elde tutulan drone ile denendi (bulundu, tek kimlikle izlendi, yaklaşma/uzaklaşma yönü doğru), FPV uçuş kaydı ve sentetik yaklaşma videosuyla ölçüldü.
 
-## 12. Kronoloji
-
-| Tarih | Adım |
-|---|---|
-| 14 Ara 2026 | meta8_n eğitimi (YOLOv8n-ReLU, tek sınıf) ve TIDL derlemesi |
-| 16–17 Ara | Kart kurulumu: Edge AI yığını, overlay, kamera, rpmsg; drone_v2 ve meta8_n kartta kıyaslandı; ilk takip ve alarm katmanı |
-| 17 Ara | Bilinen cevaplı yaklaşma videosu; model seçiminde alarm katmanı belirleyici oldu |
-| 19 Ara | Kalman takipçileri ve kıyas düzeneği; FPV uçuş kaydında `bytetrack_fo` seçildi; kart eMMC'ye temiz kuruldu |
-| 19 Ara | Yarışma şablonuna taşındı; resmi `calistir.py` kartta **basarili**; kamera kalibrasyonu ve açısal boyut; eşiğe kalan süre |
-| 20 Ara | Test seti, yüz ve filigran içermeyen 325 görüntülük setle değiştirildi; kartta yeniden ölçüldü. HDMI monitöre doğrudan görüntü (`ana.py --hdmi`, Minimal imaj için) |
-| 20 Ara | Benzer hız eşiği, alarm bandının kaldırılması, tarayıcı yayını (`--yayin`, `canli_yayin.py`); canlı kamerada elde drone denemesi |
