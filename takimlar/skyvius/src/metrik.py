@@ -62,3 +62,36 @@ def map_hesapla(tahminler, gercekler, sinif_sayisi, iou_esigi=0.5):
         if ap is not None:
             aplar.append(ap)
     return float(np.mean(aplar)) if aplar else 0.0
+
+
+def pr_hesapla(tahminler, gercekler, iou_esigi=0.5):
+    """Tek bir güven eşiğinde kesinlik ve duyarlılık.
+
+    tahminler: [(goruntu, sinif, skor, kutu)] (eşikten geçmiş olanlar), gercekler: [(goruntu, sinif, kutu)].
+    Her gerçek kutu en fazla bir tahminle eşleşir; tahminler skora göre sırayla eşleştirilir.
+    Dönen: kesinlik, duyarlılik, dogru, yanlis, kacan.
+    """
+    gt = {}
+    for g, s, k in gercekler:
+        gt.setdefault((g, s), []).append(k)
+    kullanildi = {anahtar: [False] * len(v) for anahtar, v in gt.items()}
+    dogru = yanlis = 0
+    for g, s, _, kutu in sorted(tahminler, key=lambda t: -t[2]):
+        adaylar = gt.get((g, s), [])
+        en_iyi, en_iyi_i = 0.0, -1
+        for i, gk in enumerate(adaylar):
+            if kullanildi[(g, s)][i]:
+                continue
+            iou = _iou(kutu, gk)
+            if iou > en_iyi:
+                en_iyi, en_iyi_i = iou, i
+        if en_iyi >= iou_esigi:
+            kullanildi[(g, s)][en_iyi_i] = True
+            dogru += 1
+        else:
+            yanlis += 1
+    toplam = sum(len(v) for v in gt.values())
+    kacan = toplam - dogru
+    kesinlik = dogru / (dogru + yanlis) if dogru + yanlis else 0.0
+    duyarlilik = dogru / toplam if toplam else 0.0
+    return kesinlik, duyarlilik, dogru, yanlis, kacan

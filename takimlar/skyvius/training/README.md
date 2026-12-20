@@ -1,6 +1,6 @@
 # training/
 
-Bu klasör, `model/yolov8n-relu/` altındaki modelin nasıl eğitildiğini ve T3 Gemstone O1'in C7x hızlandırıcısı için nasıl derlendiğini içerir. Eğitim ve derleme kartta değil, bir PC'de yapılmıştır. Eğitim verisi bu klasörde yoktur (veri setinin niteliği ana README'nin "Model" başlığındadır).
+Bu klasör, `model/meta8_n/` altındaki modelin nasıl eğitildiğini ve T3 Gemstone O1'in C7x hızlandırıcısı için nasıl derlendiğini içerir. Eğitim ve derleme kartta değil, bir PC'de yapılmıştır. Eğitim verisi bu klasörde yoktur (veri setinin niteliği ana README'nin "Model" başlığındadır).
 
 ## Dosyalar
 
@@ -9,7 +9,6 @@ Bu klasör, `model/yolov8n-relu/` altındaki modelin nasıl eğitildiğini ve T3
 | `egit_kendi.py` | ReLU'lu YOLOv8n tanımını üretir, COCO ön-eğitimli `yolov8n.pt` ile başlatıp eğitir ve ONNX'e (opset 11) aktarır |
 | `hazirla_meta8.py` | ONNX'i TIDL için hazırlar, TIDL prototxt dosyasını üretir |
 | `compile_meta8.py` | TIDL ile INT8 derleme |
-| `test_meta8_kutu.py` | Derlenmiş modelin kutularını aynı ONNX'in CPU float32 çıktısıyla karşılaştırır (kartta) |
 | `results.csv`, `args.yaml` | Eğitimin epoch epoch sonuçları ve ayarları |
 
 ## Ortam
@@ -63,7 +62,7 @@ python3 hazirla_meta8.py yolov8n_relu_416.onnx yolov8n-relu.onnx 0.01
 python3 compile_meta8.py yolov8n-relu.onnx yolov8n-relu.prototxt yolov8n-relu basit
 ```
 
-Çıktı klasörü (`yolov8n-relu/`) `model/` (ONNX ve prototxt) ile `artifacts/` (derlenmiş TIDL ağı) olarak repodaki `model/yolov8n-relu/` altına konmuştur.
+Çıktı klasörü (`yolov8n-relu/`) `model/` (ONNX ve prototxt) ile `artifacts/` (derlenmiş TIDL ağı) olarak repodaki `model/meta8_n/` altına konmuştur; ONNX ve prototxt orada `yolov8n_meta8.onnx` ve `yolov8n_meta8.prototxt` adını taşır (ağ aynıdır).
 
 Önemli ayrıntılar:
 
@@ -73,11 +72,11 @@ python3 compile_meta8.py yolov8n-relu.onnx yolov8n-relu.prototxt yolov8n-relu ba
 
 ## 4. Doğrulama
 
-`test_meta8_kutu.py`, derlenmiş modelin kutularını aynı ONNX'in CPU float32 çıktısıyla karşılaştırır; örnek görüntüde kutu merkezi ve boyutları 1 piksel içinde aynıdır. Doğruluk ölçümü `src/degerlendir.py` (mAP, kesinlik, duyarlılık) ve `olcum/calistir.py` ile `test-seti/` üzerinde yapılır.
+`src/test_meta8_kutu.py`, derlenmiş modelin kutularını aynı ONNX'in CPU float32 çıktısıyla karşılaştırır (kartta, root); test setinden `2071.jpg` görüntüsünde kutu merkezi 2, kenar boyları 4 piksel içinde aynıdır. Doğruluk ölçümü `src/degerlendir.py` (mAP, kesinlik, duyarlılık) ve `olcum/calistir.py` ile `test-seti/` üzerinde yapılır.
 
 ## Lisanslar ve kaynaklar
 
 - Ultralytics YOLOv8 (eğitim kütüphanesi ve COCO ön-eğitimli `yolov8n.pt` ağırlıkları): AGPL-3.0
 - Seraphim drone veri seti: CC BY 4.0
 - TI `edgeai-tidl-tools` ve TIDL: Texas Instruments lisans koşulları
-- Betikler takım içinde hazırlanmıştır.
+- Betikler takım tarafından, yapay zekâ aracı (Claude) yardımıyla hazırlanmıştır; bkz. ana README, "Kullanılan yapay zekâ araçları".

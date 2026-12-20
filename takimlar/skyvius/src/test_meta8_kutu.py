@@ -6,7 +6,7 @@ Ayni ONNX'i iki sekilde calistirir:
 Ikisini de 640'lik (letterbox'li) girdi pikselinde yazdirir ve eslestirip farki gosterir.
 Resim: karsilastir_meta8.jpg (yesil = CPU dogru, kirmizi = TIDL)
 
-Kullanim (root): python3 test_meta8_kutu.py ../model/yolov8n-relu /home/gemstone/bus.jpg
+Kullanim (kartta, root): python3 test_meta8_kutu.py ../model/meta8_n ../test-seti/goruntuler/2071.jpg
 """
 import glob, os, sys
 import cv2
@@ -14,7 +14,7 @@ import numpy as np
 import onnxruntime as ort
 
 KL = sys.argv[1]
-KAYNAK = sys.argv[2] if len(sys.argv) > 2 else "/home/gemstone/bus.jpg"
+KAYNAK = sys.argv[2] if len(sys.argv) > 2 else "../test-seti/goruntuler/2071.jpg"
 CONF = 0.3
 
 model = sorted(glob.glob(os.path.join(KL, "model", "*.onnx")))[0]
