@@ -1,4 +1,4 @@
-# Skyvius: Drone Tespiti, Takibi ve Yaklaşma Süresi Kestirimi
+# SKYVİUS: Drone Tespiti, Takibi ve Yaklaşma Süresi Kestirimi
 
 T3 Gemstone O1 üzerinde, USB kameradan alınan görüntüde drone'ları C7x hızlandırıcısında gerçek zamanlı tespit eden, izleri takip eden ve her iz için kutu boyutunun değişiminden yaklaşma süresini (TTC) kestiren, tamamen çevrimdışı çalışan bir uygulama.
 
@@ -176,7 +176,7 @@ Claude ve Claude Code (Anthropic): hata ayıklama, TIDL derleme sorunlarının �
 
 ## Takım ve lisans
 
-- **Takım:** skyvius
+- **Takım:** SKYVİUS
 - **Takım Kaptanı:** Azraaygun
 - **Üyeler:** Azraaygun, EnesHaksever, tuugbagul, Enesdrdnz, mtayyildiz14
 - **Danışman:** Yok
@@ -184,5 +184,5 @@ Claude ve Claude Code (Anthropic): hata ayıklama, TIDL derleme sorunlarının �
 - **Üçüncü taraf model, veri seti ve kütüphaneler:**
   - Ultralytics YOLOv8 (başlangıç ağırlıkları ve eğitim kodu): AGPL-3.0, https://github.com/ultralytics/ultralytics
   - TI TIDL çalışma zamanı ve onnxruntime-tidl 1.15: TI, `t3-gem-o1-edgeai` paketiyle gelir
-  - ONNX Runtime: MIT; OpenCV: Apache 2.0; NumPy: BSD-3-Clause
-  - Eğitim ve test veri seti: Seraphim drone alt kümesi, CC BY 4.0
+  - ONNX Runtime: MIT; OpenCV: Apache 2.0; NumPy: BSD-3-Clause; PyYAML: MIT; ONNX: Apache 2.0
+  - Eğitim ve test veri seti: [Seraphim Drone Detection Dataset](https://huggingface.co/datasets/lgrzybowski/seraphim-drone-detection-dataset), Łukasz Grzybowski (Seraphim Defence Systems), 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Veri setinin bir alt kümesi kullanılmıştır.
