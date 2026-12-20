@@ -156,7 +156,7 @@ Bu testin kartta işlenmiş kaydı: [docs/video/yaklasma_suresi_deneme.mp4](docs
 
 ## Demo videosu
 
-[DOLDURULACAK: YouTube bağlantısı]
+[Video Bağlantısı](https://youtu.be/VoSEzxJ5VaY?si=-y6GdZDv0D3XAH-L)
 
 
 ## Bu yarışmadaki katkı
