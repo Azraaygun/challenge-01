@@ -38,7 +38,7 @@ Geliştirme süreci, seçimlerin gerekçeleri ve bütün karşılaştırmalar: [
 - **Kart:** T3 Gemstone O1 (TI AM67A / J722S), C7x hızlandırıcı
 - **Kamera:** e-con See3CAM_24CUG (AR0234 global shutter), USB 3.0 UVC (UYVY 1280×720, 60/120 fps kipi; USB 2.0 portunda 15 fps'e düşer). Çözümde kullanılan tek sensör kameradır; karttaki IMU ve barometre kullanılmadı (gerekçe: [docs/GELISTIRME.md](docs/GELISTIRME.md), bölüm 10).
 - **Kameranın karta uyarlanması:** Kamera kartın imajında kendiliğinden çalışmadı. UVC çekirdek modülleri eksikti, kuruldu. `/dev/video0-1` kartın video kodeki olduğu için kamera adından otomatik bulunur. Otomatik pozlama ve USB 2.0 portu kare hızını 15 fps'e düşürdüğü için manuel pozlama ve USB 3.0 kullanılır (kamera 1280×720'de 120 fps verir). OpenCV MJPG'yi CPU'da çözdüğü için UYVY seçildi: kamera → model zinciri 15,9'dan 27,9 FPS'e çıktı.
-- **Ekran (isteğe bağlı):** Karta HDMI ile takılı monitör; masaüstü olmayan Minimal imajda görüntü doğrudan ekran belleğine yazılır (`--hdmi`). Ekransız kullanımda görüntü tarayıcıdan izlenir (`--yayin`).
+
 
 Solda T3 Gemstone O1 (fanlı soğutucuyla), sağda USB 3.0 kablosuyla karta bağlı See3CAM_24CUG kamera bulunuyor.
 
